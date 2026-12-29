@@ -1,11 +1,11 @@
 ## Overview
 
-Grades.com is review management software for businesses, multi-location brands and agencies. It brings reviews from Google, Facebook, BBB and other review sites into one place for every location, drafts replies in the business's voice and posts the replies a person approves where the review site allows it.
+Grades.com is review management software for businesses, multi-location brands and agencies. It brings reviews from Google, Facebook, BBB and other review sites into one place for every location, drafts replies in the business's voice and posts them where the review site allows it.
 
 ## Features
 
 - One review inbox across review sites and locations, with alerts for new reviews
-- AI reply drafts; nothing is posted until a person approves it
+- AI reply drafts for approval; on Premium, replies can also post to Google automatically
 - Review Generation: review requests by email and text, a review page and QR code
 - Review widgets and showcases for the business's website
 - AI Reputation: what ChatGPT, Gemini, Perplexity and Claude say about the business, an AI sentiment score and the review sites they cite
